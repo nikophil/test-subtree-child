@@ -1,4 +1,4 @@
-# test-subtree-child
+# child package
 
-> Repo généré automatiquement par monorepo-split depuis `test-subtree-parent`.
-> Ne pas éditer à la main.
+Ce package vit dans le monorepo `test-subtree-parent`, sous `packages/child/`.
+Son contenu est poussé à la racine de `test-subtree-child`.
